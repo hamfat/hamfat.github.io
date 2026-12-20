@@ -66,7 +66,7 @@ redirect_from:
       <div class="card"><div class="label">2026 / Teaching</div><h3>Fellow of the Higher Education Academy</h3><p>Awarded FHEA recognition in 2026, following Associate Fellowship (AFHEA) in 2023.</p></div>
       <div class="card"><div class="label">2025–2027 / Service</div><h3>Mathematical Neuroscience leadership</h3><p>Vice Chair of the Mathematical Neuroscience Group, Society for Mathematical Biology.</p></div>
     </div>
-    <p><strong>Research funding:</strong> Principal Investigator, AUT DCT Project Development Fund (NZ$113,000; January 2026–June 2027), and SECMS Research Grants (NZ$5,000 each in 2025 and 2026).</p>
+    <p><strong>Research funding:</strong> Principal Investigator, AUT DCT Project Development Fund (NZD 113,000; January 2026–June 2027), and SECMS Research Grants (NZD 5,000 each in 2025 and 2026).</p>
   </section>
 
   <section id="recent-publications">
