@@ -10,10 +10,10 @@ locale                   : "en-US"
 title                    : "Hammed Olawale Fatoyinbo"
 title_separator          : "-"
 name                     : &name "Hammed Olawale Fatoyinbo"
-description              : &description "Postdoctoral Fellow at Massey University, New Zealand"
+description              : &description "Lecturer in Mathematical Sciences at Auckland University of Technology, New Zealand. Research in mathematical biology, epidemiology and dynamical systems."
 url                      : https://hamfat.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "hamfat.github.io"
+repository               : "hamfat/hamfat.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
@@ -82,11 +82,11 @@ analytics:
 author:
   name             : "Hammed Olawale Fatoyinbo"
   avatar           : "m1.jpg"
-  bio              : "Postdoctoral Fellow"
-  location         : "Palmerston North, NZ"
-  employer         : "Massey University"
+  bio              : "Lecturer in Mathematical Sciences | Mathematical Biology, Epidemiology and Dynamical Systems"
+  location         : "Auckland, New Zealand"
+  employer         : "Auckland University of Technology"
   #pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  googlescholar    : "https://scholar.google.com/citations?user=bJG2xVMAAAAJ&hl=en&authuser=3"
+  googlescholar    : "https://scholar.google.com/citations?user=bJG2xVMAAAAJ&hl=en"
   email            :
   researchgate     : "https://www.researchgate.net/profile/Hammed-Fatoyinbo"
   uri              :
@@ -103,13 +103,13 @@ author:
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
   linkedin         : "hammed-fatoyinbo"
-  orcid            : "http://orcid.org/0000-0002-6036-2957"
+  orcid            : "https://orcid.org/0000-0002-6036-2957"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : "@HamfatF"
+  twitter          : "HamfatF"
   vine             :
   weibo            :
   xing             :
@@ -255,7 +255,7 @@ sass:
 permalink: /:categories/:title/
 # paginate: 5 # amount of posts to show
 # paginate_path: /page:num/
-timezone: America/Los_Angeles # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: Pacific/Auckland # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins
