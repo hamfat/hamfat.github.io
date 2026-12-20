@@ -5,51 +5,44 @@ permalink: /publications/
 author_profile: false
 classes: wide
 ---
-
 <style>
-.pub-modern{--ink:#143442;--teal:#087a79;--muted:#4c6270;color:var(--ink);max-width:1120px;margin:auto}.pub-modern .pub-intro{background:linear-gradient(115deg,#102c3b,#155b64);color:white;border-radius:14px;padding:32px 36px;margin:0 0 34px}.pub-modern .pub-intro h2{color:#fff;font-size:2rem;margin:0 0 10px}.pub-modern .pub-intro p{color:#e1f2f0;margin:0}.pub-modern h2{margin-top:36px;border-bottom:2px solid #dceae7;padding-bottom:9px;color:var(--ink)}.pub-modern .pub-list{list-style:none;padding:0;margin:0}.pub-modern .pub-list li{padding:16px 0;border-bottom:1px solid #e0e9e8}.pub-modern .pub-list a{font-weight:700;text-decoration:none;color:#087a79}.pub-modern .pub-list a:hover{text-decoration:underline}.pub-modern .pub-meta{display:block;color:var(--muted);font-size:.9rem;margin-top:4px}.pub-modern .pub-pill{display:inline-block;background:#e4f3ef;color:#075c5b;border-radius:20px;padding:2px 10px;font-size:.75rem;font-weight:750;margin-left:6px}.pub-modern .pub-links{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:18px}.pub-modern .pub-links a{color:#c7fff2;font-weight:700}.pub-modern details{border:1px solid #dceae7;border-radius:10px;padding:20px;margin-top:20px}.pub-modern summary{cursor:pointer;font-weight:700}.pub-modern a:focus-visible{outline:3px solid #dfae48;outline-offset:3px}@media(max-width:650px){.pub-modern .pub-intro{padding:25px 20px}}
+.pubs{--navy:#143442;--teal:#087a79;color:var(--navy);max-width:1120px;margin:auto}.pubs .intro{background:linear-gradient(115deg,#102c3b,#155b64);border-radius:14px;color:white;padding:30px 34px;margin-bottom:28px}.pubs .intro h2{color:white;margin:0 0 8px;font-size:2rem}.pubs .intro p{margin:0;color:#dff1f0}.pubs .intro a{color:#b9fff0;font-weight:700}.pubs h2{color:var(--navy);margin-top:36px;border-bottom:2px solid #deebe8;padding-bottom:8px}.pubs ol{padding-left:28px}.pubs li{padding:12px 5px;border-bottom:1px solid #e2eae9}.pubs li a{font-weight:700;color:var(--teal);text-decoration:none}.pubs li a:hover{text-decoration:underline}.pubs .meta{display:block;font-size:.91rem;color:#4c6270;margin-top:4px}.pubs .year{display:inline-block;background:#e4f3ef;border-radius:20px;padding:1px 9px;font-weight:750;color:#075c5b;font-size:.8rem}.pubs a:focus-visible{outline:3px solid #dfae48;outline-offset:3px}@media(max-width:650px){.pubs .intro{padding:24px 20px}}
 </style>
-
-<div class="pub-modern">
-  <div class="pub-intro">
-    <h2>Research publications</h2>
-    <p>Selected peer-reviewed articles and research preprints in mathematical biology, epidemiology, nonlinear dynamics and computational modelling.</p>
-    <div class="pub-links">
-      <a href="https://scholar.google.com/citations?user=bJG2xVMAAAAJ&amp;hl=en">Google Scholar ↗</a>
-      <a href="https://orcid.org/0000-0002-6036-2957">ORCID ↗</a>
-    </div>
-  </div>
-
-  <h2>Recent journal articles</h2>
-  <ul class="pub-list">
-    <li><a href="https://doi.org/10.1016/j.chemolab.2026.105951">Evaluation of hybrid PLS-KNN framework for large-scale forage quality prediction using near-infrared spectroscopy</a><span class="pub-meta">S. N. Kofie, P. Tiwari, H. O. Fatoyinbo and R. H. L. Ip · <em>Chemometrics and Intelligent Laboratory Systems</em> · 2026</span></li>
-    <li><a href="https://doi.org/10.1142/S1793524526501044">A mathematical model of HPAI transmission between dairy cattle and wild birds with environmental effects</a><span class="pub-meta">H. O. Fatoyinbo, P. Tiwari, P. O. Olanipekun and I. Ghosh · <em>International Journal of Biomathematics</em> · 2026</span></li>
-    <li><a href="https://www.sciencedirect.com/science/article/pii/S0147957126000615">Spatiotemporal dynamics and ecological risk factors of high pathogenic avian influenza A(H5N1) in Canadian wildlife: A One Health surveillance analysis</a><span class="pub-meta">H. O. Fatoyinbo and H. Jeong · <em>Comparative Immunology, Microbiology and Infectious Diseases</em> · 2026</span></li>
-    <li><a href="https://pubs.aip.org/aip/cha/article/35/10/103136/3368702/Time-series-analysis-of-coupled-slow-fast-neuron">Time series analysis of coupled slow–fast neuron models: From Hurst exponent to Granger causality</a><span class="pub-meta">I. Ghosh, H. O. Fatoyinbo and S. S. Muni · <em>Chaos</em> · 2025</span></li>
-    <li><a href="https://www.sciencedirect.com/science/article/pii/S0147957125000955">Multivariable analysis of highly pathogenic H5N1 and H5Nx avian influenza in wild birds and poultry in Asian subregions</a><span class="pub-meta">H. O. Fatoyinbo, P. Tiwari, R. H. L. Ip and V. Miranda · <em>Comparative Immunology, Microbiology and Infectious Diseases</em> · 2025</span></li>
-    <li><a href="https://www.sciencedirect.com/science/article/pii/S1007570425003958">Fractional order induced bifurcations in Caputo-type denatured Morris–Lecar neurons</a><span class="pub-meta">I. Ghosh and H. O. Fatoyinbo · <em>Communications in Nonlinear Science and Numerical Simulation</em> · 2025</span></li>
-    <li><a href="https://journals.aps.org/pre/abstract/10.1103/PhysRevE.111.044204">Comprehensive analysis of slow–fast denatured Morris–Lecar neurons</a><span class="pub-meta">I. Ghosh, H. O. Fatoyinbo and S. S. Muni · <em>Physical Review E</em> · 2025</span></li>
-    <li><a href="https://doi.org/10.1098/rsif.2024.0106">Modelling Lassa virus dynamics in West African Mastomys natalensis and the impact of human activities</a><span class="pub-meta">R. S. John, H. O. Fatoyinbo and D. T. S. Hayman · <em>Journal of the Royal Society Interface</em> · 2024</span></li>
-    <li><a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0303756">Avian influenza viruses in New Zealand wild birds, with an emphasis on subtypes H5 and H7: Their distinctive epidemiology and genomic properties</a><span class="pub-meta">W. L. Stanislawek, T. Tana, T. G. Rawdon, S. C. Cork, K. Chen, H. Fatoyinbo, N. Cogger et al. · <em>PLOS ONE</em> · 2024</span></li>
-  </ul>
-
-  <h2>Accepted for publication</h2>
-  <ul class="pub-list"><li><a href="https://arxiv.org/abs/2512.15118">Stochastic Modelling and Analysis of Within-Farm Highly Pathogenic Avian Influenza Dynamics in Dairy Cattle</a><span class="pub-meta">P. Tiwari, M. Smitha and H. O. Fatoyinbo · Accepted in <em>Mathematical Modelling and Numerical Simulation with Applications</em>, according to the supplied CV; arXiv version linked.</span></li></ul>
-
-  <h2>Preprints</h2>
-  <ul class="pub-list">
-    <li><a href="https://arxiv.org/abs/2611.12005">Short-term associations between wild-bird and mammalian high pathogenic avian influenza detection in the United States</a><span class="pub-meta">H. O. Fatoyinbo · arXiv · 2026</span></li>
-    <li><a href="https://doi.org/10.48550/arXiv.2608.12956">Stochastic Spatial Metapopulation Modelling of HPAI Control and Poultry Restocking on Jolly Island</a><span class="pub-meta">H. O. Fatoyinbo, I. Ghosh, P. Tiwari, P. O. Olanipekun, A. Abidemi and R. H. L. Ip · arXiv · 2026</span></li>
-    <li><a href="https://arxiv.org/pdf/2607.03686">Collective Phase Reorganization and Cluster Synchronization in Networks of Coupled Gumowski–Mira Maps</a><span class="pub-meta">H. O. Fatoyinbo and I. Ghosh · arXiv · 2026</span></li>
-    <li><a href="https://arxiv.org/abs/2508.19817">Disrupting the scammer lifecycle: A dynamically-consistent numerical analysis of a compartment model for scam-victim dynamics</a><span class="pub-meta">Y. O. Tijani, I. Ghosh, S. D. Oloniiju and H. O. Fatoyinbo · arXiv · 2025</span></li>
-  </ul>
-
-  <h2>Earlier publications</h2>
-  <p>Older publication entries are preserved below from the existing Jekyll publication collection. This archive may overlap with selected articles above until the individual collection entries are updated.</p>
-  <details markdown="1"><summary>Browse the existing publication archive</summary>
-{% include base_path %}
-{% for post in site.publications reversed %}
-  {% include archive-single.html %}
-{% endfor %}
-  </details>
+<div class="pubs">
+<div class="intro"><h2>Publications</h2><p>Complete list of published research articles and conference papers, arranged from newest to oldest.</p><p style="margin-top:12px"><a href="https://scholar.google.com/citations?user=bJG2xVMAAAAJ&amp;hl=en">Google Scholar ↗</a> &nbsp; <a href="https://orcid.org/0000-0002-6036-2957">ORCID ↗</a></p></div>
+<h2>Published research</h2>
+<ol>
+<li><a href="https://doi.org/10.1063/5.0350977">Collective phase reorganization and cluster synchronization in networks of coupled Gumowski–Mira maps</a><span class="meta">H. O. Fatoyinbo and I. Ghosh · <em>Chaos, 36(12), 123121</em> · <span class="year">2026</span></span></li>
+<li><a href="https://doi.org/10.1016/j.chemolab.2026.105951">Evaluation of hybrid PLS-KNN framework for large-scale forage quality prediction using near-infrared spectroscopy</a><span class="meta">S. N. Kofie, P. Tiwari, H. O. Fatoyinbo and R. H. L. Ip · <em>Chemometrics and Intelligent Laboratory Systems</em> · <span class="year">2026</span></span></li>
+<li><a href="https://doi.org/10.1142/S1793524526501044">A mathematical model of HPAI transmission between dairy cattle and wild birds with environmental effects</a><span class="meta">H. O. Fatoyinbo, P. Tiwari, P. O. Olanipekun and I. Ghosh · <em>International Journal of Biomathematics</em> · <span class="year">2026</span></span></li>
+<li><a href="https://www.sciencedirect.com/science/article/pii/S0147957126000615">Spatiotemporal dynamics and ecological risk factors of high pathogenic avian influenza A(H5N1) in Canadian wildlife: A One Health surveillance analysis</a><span class="meta">H. O. Fatoyinbo and H. Jeong · <em>Comparative Immunology, Microbiology and Infectious Diseases</em> · <span class="year">2026</span></span></li>
+<li><a href="https://pubs.aip.org/aip/cha/article/35/10/103136/3368702/Time-series-analysis-of-coupled-slow-fast-neuron">Time series analysis of coupled slow–fast neuron models: From Hurst exponent to Granger causality</a><span class="meta">I. Ghosh, H. O. Fatoyinbo and S. S. Muni · <em>Chaos</em> · <span class="year">2025</span></span></li>
+<li><a href="https://www.sciencedirect.com/science/article/pii/S0147957125000955">Multivariable analysis of highly pathogenic H5N1 and H5Nx avian influenza in wild birds and poultry in Asian subregions</a><span class="meta">H. O. Fatoyinbo, P. Tiwari, R. H. L. Ip and V. Miranda · <em>Comparative Immunology, Microbiology and Infectious Diseases</em> · <span class="year">2025</span></span></li>
+<li><a href="https://www.sciencedirect.com/science/article/pii/S1007570425003958">Fractional order induced bifurcations in Caputo-type denatured Morris–Lecar neurons</a><span class="meta">I. Ghosh and H. O. Fatoyinbo · <em>Communications in Nonlinear Science and Numerical Simulation</em> · <span class="year">2025</span></span></li>
+<li><a href="https://journals.aps.org/pre/abstract/10.1103/PhysRevE.111.044204">Comprehensive analysis of slow–fast denatured Morris–Lecar neurons</a><span class="meta">I. Ghosh, H. O. Fatoyinbo and S. S. Muni · <em>Physical Review E</em> · <span class="year">2025</span></span></li>
+<li><a href="https://doi.org/10.1098/rsif.2024.0106">Modelling Lassa virus dynamics in West African Mastomys natalensis and the impact of human activities</a><span class="meta">R. S. John, H. O. Fatoyinbo and D. T. S. Hayman · <em>Journal of the Royal Society Interface</em> · <span class="year">2024</span></span></li>
+<li><a href="https://doi.org/10.1063/5.0217017">On the higher-order smallest ring-star network of Chialvo neurons under diffusive couplings</a><span class="meta">A. S. Nair, I. Ghosh, H. O. Fatoyinbo and S. S. Muni · <em>Chaos</em> · <span class="year">2024</span></span></li>
+<li><a href="https://link.springer.com/article/10.1140/epjp/s13360-024-05363-0">Dynamical properties of a small heterogeneous chain network of neurons in discrete time</a><span class="meta">I. Ghosh, A. S. Nair, H. O. Fatoyinbo and S. S. Muni · <em>European Physical Journal Plus</em> · <span class="year">2024</span></span></li>
+<li><a href="https://www.sciencedirect.com/science/article/pii/S277318632400046X">A dynamical system framework for a mathematical model of atherosclerosis</a><span class="meta">D. Mukherjee, S. S. Muni and H. O. Fatoyinbo · <em>Franklin Open</em> · <span class="year">2024</span></span></li>
+<li><a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0303756">Avian influenza viruses in New Zealand wild birds, with an emphasis on subtypes H5 and H7: Their distinctive epidemiology and genomic properties</a><span class="meta">W. L. Stanislawek, T. Tana, T. G. Rawdon, S. C. Cork, K. Chen, H. Fatoyinbo, N. Cogger et al. · <em>PLOS ONE</em> · <span class="year">2024</span></span></li>
+<li><a href="https://www.worldscientific.com/doi/10.1142/S0218127423300197">A synopsis of the non-invertible, two-dimensional, border-collision normal form with applications to power converters</a><span class="meta">H. O. Fatoyinbo and D. J. W. Simpson · <em>International Journal of Bifurcation and Chaos</em> · <span class="year">2023</span></span></li>
+<li><a href="https://link.springer.com/article/10.1007/s11071-023-08717-y">On the analysis of a time-varying noise-modulated heterogeneous coupled network of Chialvo neurons under the influence of electromagnetic flux</a><span class="meta">I. Ghosh, S. S. Muni and H. O. Fatoyinbo · <em>Nonlinear Dynamics</em> · <span class="year">2023</span></span></li>
+<li><a href="https://link.springer.com/article/10.1007/s11538-022-01043-1">Pattern Formation in a Spatially-Extended Model of Pacemaker Dynamics in Smooth Muscle Cells</a><span class="meta">H. O. Fatoyinbo, R. G. Brown, D. J. W. Simpson and B. van Brunt · <em>Bulletin of Mathematical Biology, 84, 5</em> · <span class="year">2022</span></span></li>
+<li><a href="https://www.worldscientific.com/doi/abs/10.1142/S0218127422300208">Dynamical effects of electromagnetic flux on Chialvo neuron map: Nodal and network behaviors</a><span class="meta">S. S. Muni, H. O. Fatoyinbo and I. Ghosh · <em>International Journal of Bifurcation and Chaos, 32(9)</em> · <span class="year">2022</span></span></li>
+<li><a href="https://www.sciencedirect.com/science/article/abs/pii/S037843712200437X">Lyapunov stability analysis and optimization measures for a dengue disease transmission model</a><span class="meta">A. Abidemi, J. Ackora-Prah, H. O. Fatoyinbo and J. K. K. Asamoah · <em>Physica A, 602, 127646</em> · <span class="year">2022</span></span></li>
+<li><a href="https://ieeexplore.ieee.org/document/9765094">Numerical Bifurcation Analysis of Improved Denatured Morris–Lecar Neuron Model</a><span class="meta">H. O. Fatoyinbo, S. S. Muni, I. Ghosh, I. O. Sarumi and A. Abidemi · <em>2022 International Conference on Decision Aid Sciences and Applications, pp. 55–60</em> · <span class="year">2022</span></span></li>
+<li><a href="https://ieeexplore.ieee.org/document/9765106">Evaluation of the Efficacy of Wolbachia Intervention on Dengue Burden in a Population: A Mathematical Insight</a><span class="meta">A. Abidemi, H. O. Fatoyinbo, J. K. K. Asamoah and S. S. Muni · <em>2022 International Conference on Decision Aid Sciences and Applications, pp. 1618–1627</em> · <span class="year">2022</span></span></li>
+<li><a href="https://doi.org/10.1140/epjb/s10051-021-00269-7">Influence of Sodium Inward Current on Dynamical Behaviour of Modified Morris–Lecar Model</a><span class="meta">H. O. Fatoyinbo, S. S. Muni and A. Abidemi · <em>European Physical Journal B, 95, 4</em> · <span class="year">2022</span></span></li>
+<li><a href="https://ieeexplore.ieee.org/document/9682382">Mathematical Analysis of Optimal Cost-effective Control of COVID-19: A Case Study</a><span class="meta">A. Abidemi and H. O. Fatoyinbo · <em>2021 International Conference on Decision Aid Sciences and Applications, pp. 95–102</em> · <span class="year">2021</span></span></li>
+<li><a href="https://ieeexplore.ieee.org/document/9317064">Analysis of Dengue Fever Transmission Dynamics with Multiple Controls: A Mathematical Approach</a><span class="meta">A. Abidemi, H. O. Fatoyinbo and J. K. K. Asamoah · <em>2020 International Conference on Decision Aid Sciences and Applications, pp. 971–978</em> · <span class="year">2020</span></span></li>
+<li><a href="https://doi.org/10.1007/s11538-020-00771-6">Numerical Bifurcation Analysis of Pacemaker Dynamics in a Model of Smooth Muscle Cells</a><span class="meta">H. O. Fatoyinbo, R. G. Brown, D. J. W. Simpson and B. van Brunt · <em>Bulletin of Mathematical Biology, 82, 95</em> · <span class="year">2020</span></span></li>
+</ol>
+<h2>Accepted for publication</h2>
+<ul><li><a href="https://arxiv.org/abs/2512.15118">Stochastic Modelling and Analysis of Within-Farm Highly Pathogenic Avian Influenza Dynamics in Dairy Cattle</a><span class="meta">P. Tiwari, M. Smitha and H. O. Fatoyinbo · Accepted in <em>Mathematical Modelling and Numerical Simulation with Applications</em> (status as stated in supplied CV). Preprint linked.</span></li></ul>
+<h2>Preprints</h2>
+<ul>
+<li><a href="https://arxiv.org/abs/2611.12005">Short-term associations between wild-bird and mammalian high pathogenic avian influenza detection in the United States</a><span class="meta">H. O. Fatoyinbo · arXiv · 2026</span></li>
+<li><a href="https://doi.org/10.48550/arXiv.2608.12956">Stochastic Spatial Metapopulation Modelling of HPAI Control and Poultry Restocking on Jolly Island</a><span class="meta">H. O. Fatoyinbo, I. Ghosh, P. Tiwari, P. O. Olanipekun, A. Abidemi and R. H. L. Ip · arXiv · 2026</span></li>
+<li><a href="https://arxiv.org/abs/2508.19817">Disrupting the scammer lifecycle: A dynamically-consistent numerical analysis of a compartment model for scam-victim dynamics</a><span class="meta">Y. O. Tijani, I. Ghosh, S. D. Oloniiju and H. O. Fatoyinbo · arXiv · 2025</span></li>
+</ul>
 </div>
