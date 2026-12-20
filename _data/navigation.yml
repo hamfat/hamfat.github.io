@@ -1,21 +1,17 @@
-# main links links
+# Main navigation for the academic website
+# Homepage sections use root anchors so they work from any page.
 main:
+  - title: "Home"
+    url: /
+  - title: "Research"
+    url: /#research
   - title: "Publications"
     url: /publications/
-
-  - title: "Talks"
-    url: /talks/    
-
   - title: "Teaching"
-    url: /teaching/    
-    
-  - title: "Portfolio"
-    url: /portfolio/
-        
-  - title: "Blog Posts"
-    url: /year-archive/
-    
+    url: /teaching/
+  - title: "Talks"
+    url: /talks/
   - title: "CV"
     url: /cv/
-    
-  
+  - title: "Contact"
+    url: /#connect
