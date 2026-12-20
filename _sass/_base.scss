@@ -254,13 +254,11 @@ figcaption {
   }
 }
 
-
 /* Fix IE9 SVG bug */
 
 svg:not(:root) {
   overflow: hidden;
 }
-
 
 /*
    Navigation lists
@@ -271,12 +269,12 @@ svg:not(:root) {
  *
  * Example usage:
  * <nav>
- *    <ul>
- *      <li><a href="#link-1">Link 1</a></li>
- *      <li><a href="#link-2">Link 2</a></li>
- *      <li><a href="#link-3">Link 3</a></li>
- *    </ul>
- *  </nav>
+ * <ul>
+ * <li><a href="#link-1">Link 1</a></li>
+ * <li><a href="#link-2">Link 2</a></li>
+ * <li><a href="#link-3">Link 3</a></li>
+ * </ul>
+ * </nav>
  */
 
 nav {
@@ -312,4 +310,63 @@ nav {
 b, i, strong, em, blockquote, p, q, span, figure, img, h1, h2, header, input, a, tr, td, form button, input[type="submit"], .btn, .highlight, .archive__item-teaser {
   -webkit-transition: $global-transition;
   transition: $global-transition;
+}
+/* ==========================================================================
+   ACADEMIC WEBSITE REFINEMENTS
+   Append this block to the END of _sass/_base.scss.
+   Designed to work alongside the existing AcademicPages / Minimal Mistakes CSS.
+   ========================================================================== */
+
+/* Accessible focus and smooth navigation */
+html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; }
+body { line-height: 1.65; }
+:focus-visible { outline: 3px solid #d7a94d; outline-offset: 3px; }
+
+/* Keep headings crisp without overriding custom homepage headings */
+.page__content h2,
+.archive > h2 {
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+.page__content p { line-height: 1.7; }
+
+/* Header / main navigation */
+.masthead {
+  background-color: #ffffff;
+  border-bottom: 1px solid #dce9e8;
+}
+.greedy-nav { background-color: transparent; }
+.greedy-nav a { color: #143442; }
+.greedy-nav a:hover { color: #087a79; }
+.greedy-nav .visible-links a:before { background-color: #087a79; }
+.greedy-nav .site-title { font-weight: 750; letter-spacing: -0.02em; }
+
+/* Standard links, with accessible hover treatment */
+.page__content a:not(.btn),
+.archive a:not(.btn) {
+  text-underline-offset: 0.15em;
+}
+.page__content a:not(.btn):hover,
+.archive a:not(.btn):hover { color: #075c5b; }
+
+/* Keep images and embedded content within available space */
+.page__content img,
+.archive img { max-width: 100%; height: auto; }
+
+/* Footer */
+.page__footer { background-color: #102c3b; color: #dcebea; }
+.page__footer a { color: #b9eee5; }
+.page__footer a:hover { color: #ffffff; }
+
+/* Mobile spacing: no site-wide fixed width */
+@media (max-width: 768px) {
+  .masthead { padding-left: 0.25rem; padding-right: 0.25rem; }
+  .page__content { overflow-wrap: anywhere; }
+  .page__content h2 { line-height: 1.3; }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; }
 }
